@@ -1,0 +1,27 @@
+body{
+    padding: 40px;
+}
+.services{
+    background-color: #f7fbfc;
+    padding: 20px 10px;
+    text-align: center;
+}
+.service-box{
+    width: 250px;
+    padding: 15px;
+    margin: 10px;
+    border: 1px solid #ccc;
+    background-color: #ffffff;
+    display: inline-block;
+    vertical-align: top;
+}
+.service-title{
+    color: #00a0e9;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+.service-solve{
+    font-size: 13px;
+    color: #555;
+    line-height: 1.4;
+}

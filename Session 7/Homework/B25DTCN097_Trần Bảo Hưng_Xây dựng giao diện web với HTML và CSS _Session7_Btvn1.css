@@ -1,0 +1,13 @@
+.banner{
+    text-align: center;
+    color: black;
+    width: 100%;
+    height: 150px;
+}
+h1{
+    background-color: #1eff29;
+}
+.dotted{
+    text-decoration-line: underline;
+    text-decoration-style: dotted;
+}

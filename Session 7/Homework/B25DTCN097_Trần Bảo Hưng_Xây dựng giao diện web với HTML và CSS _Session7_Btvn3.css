@@ -1,0 +1,15 @@
+.special{
+    color: orange;
+}
+.special .star {
+    color: gold;
+}
+.name{
+    color: black;
+}
+.type{
+    color: chartreuse;
+}
+.info{
+    color: silver;
+}
